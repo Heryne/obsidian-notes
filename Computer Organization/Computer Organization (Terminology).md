@@ -1,13 +1,13 @@
 
 ***
 # index
-- [[#Chapter 1 Basic Concepts and Computer Evolution]]
-- [[#Chapter 5 Internal Memory]]
-- [[#Chapter 6 External Memory]]
-- [[#Chapter 7 Input/Output]]
-- [[#Chapter 10 Computer Arithmetic]]
-- [[#Chapter 11 Digital Logic]]
-- [[#GDB]]
+- [Chapter 1 Basic Concepts and Computer Evolution](#chapter-1-basic-concepts-and-computer-evolution)
+- [Chapter 5 Internal Memory](#chapter-5-internal-memory)
+- [Chapter 6 External Memory](#chapter-6-external-memory)
+- [Chapter 7 Input/Output](#chapter-7-inputoutput)
+- [Chapter 10 Computer Arithmetic](#chapter-10-computer-arithmetic)
+- [Chapter 11 Digital Logic](#chapter-11-digital-logic)
+- [GDB](#gdb)
 
 
 ### Chapter 1 Basic Concepts and Computer Evolution
